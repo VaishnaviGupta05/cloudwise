@@ -46,7 +46,7 @@ Rate-card values used by the estimator:
 
 ## 3. Technical Architecture
 
-![CloudWise architecture](docs/architecture.png)
+![CloudWise architecture]architecture.png
 
 - **Frontend:** Next.js / React application, deployed on Vercel.
 - **Backend:** Next.js server-side API routes, deployed as Vercel serverless functions.
