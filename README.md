@@ -46,7 +46,7 @@ Rate-card values used by the estimator:
 
 ## 3. Technical Architecture
 
-![CloudWise architecture]architecture.png
+![CloudWise architecture](architecture.png)
 
 - **Frontend:** Next.js / React application, deployed on Vercel.
 - **Backend:** Next.js server-side API routes, deployed as Vercel serverless functions.
@@ -137,7 +137,7 @@ The estimate endpoint should return a JSON object containing the recommendation,
 - **Backend health:** https://cloudwise-vg.vercel.app/health
 - **GitHub:** https://github.com/VaishnaviGupta05/cloudwise
 - **Demo video:** (https://drive.google.com/file/d/1aGpehFJNI6cMbNAxjAF_oMRk2VuoXCN7/view?usp=sharing)
-- **Architecture diagram:** `docs/architecture.png`
+- **Architecture diagram:** `architecture.png`
 
 ## 8. Declaration
 
