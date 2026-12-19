@@ -136,7 +136,7 @@ The estimate endpoint should return a JSON object containing the recommendation,
 - **Live application:** https://cloudwise-vg.vercel.app
 - **Backend health:** https://cloudwise-vg.vercel.app/health
 - **GitHub:** https://github.com/VaishnaviGupta05/cloudwise
-- **Demo video:** (https://drive.google.com/file/d/1aGpehFJNI6cMbNAxjAF_oMRk2VuoXCN7/view?usp=sharing)
+- **Demo video:** (https://drive.google.com/file/d/1oz06t7R1Rb5zm3PuxSi9SToOuKWP84sI/view?usp=sharing)
 - **Architecture diagram:** `architecture.png`
 
 ## 8. Declaration
